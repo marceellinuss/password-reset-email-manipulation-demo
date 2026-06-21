@@ -14,7 +14,7 @@ Pada kondisi normal, fitur reset password seharusnya hanya menerima satu alamat 
 ## Struktur Project Singkat
 
 ```text
-password-reset-demo
+password-reset-email-manipulation-demo
 ├── src
 │   └── main
 │       ├── java
